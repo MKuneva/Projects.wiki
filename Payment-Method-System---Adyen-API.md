@@ -1,4 +1,4 @@
-## Payment Method System
+## Project Context
 
 This project aimes to test Adyen API - its payment flows and webhooks. I worked for an external stakeholder who wanted me to research into payment providers and after selecting Adyen, as the most suitable for him, test it and help him integrate it to his payment flow in his webshop.
 
